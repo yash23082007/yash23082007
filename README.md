@@ -5,10 +5,20 @@
 **B.Tech CSE · Artificial Intelligence | JECRC Foundation, Jaipur**  
 Building full-stack products, intelligent ML systems, and developer tools that solve real-world problems.
 
-[[https://img.shields.io/badge/GitHub-yash23082007-181717?style=flat-square&logo=github]](https://github.com/yash23082007)
-[[https://img.shields.io/badge/LinkedIn-Yash%20Vijay-0A66C2?style=flat-square&logo=linkedin]](https://www.linkedin.com/in/yash-vijay-b0a75937a)
-[[https://img.shields.io/badge/Email-ktanayash%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white]](mailto:ktanayash@gmail.com)
-[[https://img.shields.io/badge/X-%40Yashvj18-000000?style=flat-square&logo=x]](https://x.com/Yashvj18)
+<p align="center">
+  <a href="https://github.com/yash23082007">
+    <img src="https://img.shields.io/badge/GitHub-yash23082007-181717?style=flat-square&logo=github" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/yash-vijay-b0a75937a">
+    <img src="https://img.shields.io/badge/LinkedIn-Yash%20Vijay-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn" />
+  </a>
+  <a href="mailto:ktanayash@gmail.com">
+    <img src="https://img.shields.io/badge/Email-ktanayash%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://x.com/Yashvj18">
+    <img src="https://img.shields.io/badge/X-%40Yashvj18-000000?style=flat-square&logo=x" alt="X" />
+  </a>
+</p>
 
 </div>
 
@@ -65,14 +75,14 @@ Building full-stack products, intelligent ML systems, and developer tools that s
 
 ### 📊 GitHub Activity
 
-<div align="center">
+<p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=yash23082007&show_icons=true&hide_border=true&theme=github_dark" alt="Yash Vijay's GitHub Stats" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yash23082007&layout=compact&hide_border=true&theme=github_dark" alt="Top Languages" height="165" />
-</div>
+</p>
 
 <br />
 
-<div align="center">
+<p align="center">
   <strong>Build. Learn. Iterate. Repeat. 🚀</strong><br />
   <sub>Always open to code reviews, collaborations, and interesting engineering challenges.</sub>
-</div>
+</p>
