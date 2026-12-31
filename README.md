@@ -10,14 +10,15 @@ Building full-stack products, intelligent ML systems, and developer tools that s
 </div>
 
 🛠️ Tech Stack
-Languages: C++ Python JavaScript TypeScript HTML/CSS
-Frontend: React.js Next.js Tailwind CSS Vite
-Backend & Databases: FastAPI Flask Node.js Express.js SQLAlchemy MongoDB PostgreSQL
-AI / ML: PyTorch Scikit-learn MediaPipe Pinecone SHAP RAG AI Tool Calling
-DevOps & Tools: Docker Nginx Git GitHub Actions Playwright Vercel Render
+Category	Technologies
+Languages	C++ · Python · JavaScript · TypeScript · HTML/CSS
+Frontend	React.js · Next.js · Tailwind CSS · Vite
+Backend & Databases	FastAPI · Flask · Node.js · Express.js · SQLAlchemy · MongoDB · PostgreSQL
+AI / ML	PyTorch · Scikit-learn · MediaPipe · Pinecone · SHAP · RAG · AI Tool Calling
+DevOps & Tools	Docker · Nginx · Git · GitHub Actions · Playwright · Vercel · Render
 🚀 Featured Projects
 
-A portfolio of 16 projects across AI/ML, full-stack engineering, and developer productivity.
+16 projects across AI/ML, full-stack engineering, and developer productivity.
 
 🤖 AI, ML & Decision Systems
 Project	Description	Links
