@@ -73,16 +73,7 @@ Building full-stack products, intelligent ML systems, and developer tools that s
 
 ---
 
-### 📊 GitHub Activity
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yash23082007&show_icons=true&hide_border=true&theme=github_dark" alt="Yash Vijay's GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yash23082007&layout=compact&hide_border=true&theme=github_dark" alt="Top Languages" height="165" />
-</p>
-
-<br />
-
-<p align="center">
   <strong>Build. Learn. Iterate. Repeat. 🚀</strong><br />
   <sub>Always open to code reviews, collaborations, and interesting engineering challenges.</sub>
 </p>
