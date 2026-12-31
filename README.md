@@ -2,7 +2,7 @@
 
 # Hi, I'm Yash Vijay 👋
 
-**B.Tech CSE (AI) @ JECRC Foundation, Jaipur** · *9.38 CGPA*  
+                    B.Tech CSE (AI) 
 Building full-stack products, applied ML pipelines, and developer tools.
 
 [[https://img.shields.io/badge/GitHub-yash23082007-181717?style=flat-square&logo=github]](https://github.com/yash23082007)
@@ -14,13 +14,7 @@ Building full-stack products, applied ML pipelines, and developer tools.
 
 ---
 
-### About Me
 
-- 🎓 2nd-year B.Tech in Computer Science & Artificial Intelligence (**JECRC Foundation**, 2025–2029)
-- 🏆 **GSSoC '26** (Top 5%) · **3rd Grand Award** at Aethra Hackathon (*ARKIVE*)
-- 💻 **560+ DSA problems** solved across LeetCode & CodeChef
-- 📈 **2,227 contributions** in the past year across 50+ public repositories
-- 🎯 Currently open to **Software Engineering, Full-Stack & AI/ML internships**
 
 ---
 
